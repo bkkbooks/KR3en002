@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3en002/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 祝由科
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3en002.xml
+hash: sha256:640067011d8ebc3aae3aff20a99f7171ee78ae811594c81d9b7b0e7ca6b2381f
